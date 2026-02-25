@@ -1,145 +1,15 @@
 {
   "users": [
     {
-      "name": "John Locke",
-      "email": "johnlocke@mail.com",
-      "role": 1,
-      "id": "1",
-      "password": "default"
-    },
-    {
-      "name": "Stephen Gray ",
-      "email": "stephen@mail.com",
-      "role": 0,
-      "id": "2",
-      "password": "default",
-      "adminType": "Normal"
-    },
-    {
       "name": "Joshua",
       "email": "joshua@mail.com",
       "role": 0,
       "password": "default",
-      "id": "3",
+      "id": "1",
       "adminType": "Supervisor"
-    },
-    {
-      "id": "4",
-      "name": "Alice",
-      "email": "alice@mail.com",
-      "password": "default",
-      "role": 1
-    },
-    {
-      "id": "5",
-      "name": "jack",
-      "email": "jack@mail.com",
-      "password": "default",
-      "role": 1
-    },
-    {
-      "id": "6",
-      "name": "jamie",
-      "email": "jamie@mail.com",
-      "password": "default",
-      "role": 0,
-      "adminType": "Normal"
-    },
-    {
-      "id": "7",
-      "name": "james",
-      "email": "james@mail.com",
-      "password": "default",
-      "role": 1
-    },
-    {
-      "id": "8",
-      "name": "jun",
-      "email": "jun@mail.com",
-      "password": "default",
-      "role": 1
     }
   ],
   "loginActivities": [
-    {
-      "id": "9a99",
-      "userId": "2",
-      "name": "Stephen Gray ii",
-      "email": "stephen@mail.com",
-      "role": 0,
-      "loginTime": "2026-02-23T09:05:11.963Z"
-    },
-    {
-      "id": "96f0",
-      "userId": "3",
-      "name": "Joshua",
-      "email": "joshua@mail.com",
-      "role": 0,
-      "loginTime": "2026-02-23T09:49:46.916Z"
-    },
-    {
-      "id": "5df4",
-      "userId": "3",
-      "name": "Joshua",
-      "email": "joshua@mail.com",
-      "role": 0,
-      "loginTime": "2026-02-23T11:19:29.003Z"
-    },
-    {
-      "id": "fe7a",
-      "userId": "3",
-      "name": "Joshua",
-      "email": "joshua@mail.com",
-      "role": 0,
-      "loginTime": "2026-02-24T06:35:46.458Z"
-    },
-    {
-      "id": "86bf",
-      "userId": "8",
-      "name": "jun",
-      "email": "jun@mail.com",
-      "role": 1,
-      "loginTime": "2026-02-24T09:51:30.677Z"
-    },
-    {
-      "id": "2031",
-      "userId": "8",
-      "name": "jun",
-      "email": "jun@mail.com",
-      "role": 1,
-      "loginTime": "2026-02-24T09:52:03.614Z"
-    },
-    {
-      "id": "58c6",
-      "userId": "3",
-      "name": "Joshua",
-      "email": "joshua@mail.com",
-      "role": 0,
-      "loginTime": "2026-02-24T09:52:34.310Z"
-    },
-    {
-      "id": "ce06",
-      "userId": "8",
-      "name": "jun",
-      "email": "jun@mail.com",
-      "role": 1,
-      "loginTime": "2026-02-25T05:35:48.663Z"
-    },
-    {
-      "id": "1dc9",
-      "userId": "2",
-      "name": "Stephen Gray ",
-      "email": "stephen@mail.com",
-      "role": 0,
-      "loginTime": "2026-02-25T05:39:06.208Z"
-    },
-    {
-      "id": "e777",
-      "userId": "3",
-      "name": "Joshua",
-      "email": "joshua@mail.com",
-      "role": 0,
-      "loginTime": "2026-02-25T05:53:36.967Z"
-    }
+    
   ]
 }

@@ -1,0 +1,38 @@
+
+
+<app-logout-button></app-logout-button>
+
+<div *ngIf="currentUser">
+  <h2>Welcome, {{ currentUser.name }}</h2>
+  <p>Email: {{ currentUser.email }}</p>
+  <p>Role: {{ currentUser.role === 0 ? 'Admin' : 'Customer' }}</p>
+</div>
+
+<div *ngIf="currentUser" class="login-activities">
+  <h3>Your Recent Logins</h3>
+
+  <!-- Spinner while loading -->
+  <mat-progress-spinner
+    *ngIf="isLoading"
+    mode="indeterminate"
+    diameter="50">
+  </mat-progress-spinner>
+
+  <!-- Table of recent logins -->
+  <table mat-table [dataSource]="recentActivities" class="mat-elevation-z8" *ngIf="!isLoading && recentActivities.data.length > 0">
+
+    <!-- Login Time Column -->
+    <ng-container matColumnDef="loginTime">
+      <th mat-header-cell *matHeaderCellDef> Login Time </th>
+      <td mat-cell *matCellDef="let activity"> {{ activity.loginTime | date:'short' }} </td>
+    </ng-container>
+
+    <tr mat-header-row *matHeaderRowDef="displayedColumns"></tr>
+    <tr mat-row *matRowDef="let row; columns: displayedColumns;"></tr>
+  </table>
+
+  <!-- Fallback if no logins -->
+  <p *ngIf="!isLoading && recentActivities.data.length === 0">
+    You have no recent login activities.
+  </p>
+</div>

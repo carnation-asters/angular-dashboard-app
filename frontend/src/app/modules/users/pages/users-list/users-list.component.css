@@ -1,0 +1,67 @@
+/* Container for table and paginator */
+.table-container {
+  margin-top: 20px;
+  overflow-x: auto; /* Horizontal scroll on small screens */
+}
+
+/* Mat table styling */
+table.mat-table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0 5px; /* Adds spacing between rows */
+}
+
+/* Header cells */
+th.mat-header-cell {
+  background-color: #f5f5f5;
+  font-weight: 600;
+  padding: 12px 16px;
+  text-align: left;
+}
+
+/* Regular cells */
+td.mat-cell {
+  padding: 12px 16px;
+}
+
+/* Hover effect for rows */
+tr.mat-row:hover {
+  background-color: #f1f1f1;
+}
+
+/* Rounded card-like row effect (optional) */
+tr.mat-row {
+  border-radius: 4px;
+  margin-bottom: 5px;
+}
+
+/* Buttons in table cells */
+td.mat-cell button {
+  margin-right: 5px;
+}
+
+/* Paginator spacing */
+.mat-paginator {
+  margin-top: 10px;
+}
+
+/* Loading spinner */
+.loading-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+/* Full width search field */
+.full-width {
+  width: 100%;
+  margin-bottom: 15px;
+}
+
+.table-container {
+  margin: 20px; /* space from all sides */
+  padding: 10px; /* inner padding for breathing room */
+  overflow-x: auto; /* horizontal scroll on small screens */
+  box-sizing: border-box; /* ensure padding doesn't break width */
+}

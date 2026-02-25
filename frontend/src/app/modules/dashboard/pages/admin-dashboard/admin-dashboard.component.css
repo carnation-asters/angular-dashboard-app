@@ -1,0 +1,147 @@
+.actions {
+  margin-bottom: 20px;
+}
+.dashboard-container {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  padding: 20px;
+}
+ 
+.widgets {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.widget-card {
+  flex: 1;
+  min-width: 150px;
+  text-align: center;
+  padding: 20px;
+}
+
+.dashboard-container {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  padding: 20px;
+}
+
+
+/* Charts cards */
+.charts-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem;
+  margin-bottom: 2rem;
+}
+
+.chart-card {
+  flex: 1 1 500px; /* responsive cards */
+  padding: 1rem;
+  min-height: 450px;
+}
+
+/* Ensure charts render correctly */
+ngx-charts-bar-vertical,
+ngx-charts-pie-chart {
+  display: block;
+  margin: 0 auto;
+  min-height: 400px;
+}
+
+/* --- Activity Table Container --- */
+.activity-container {
+  background-color: #fff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+}
+
+.activity-container h3 {
+  margin-bottom: 15px;
+  font-size: 18px;
+  color: #333;
+}
+
+
+table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0 8px;
+}
+
+th.mat-header-cell {
+  background-color: #f0f0f0;
+  font-weight: 600;
+  color: #333;
+  padding: 12px;
+  border-radius: 8px 8px 0 0;
+}
+
+td.mat-cell {
+  background-color: #fafafa;
+  padding: 12px;
+  color: #555;
+}
+
+tr.mat-row {
+  transition: background-color 0.2s;
+}
+
+tr.mat-row:hover td {
+  background-color: #e8f0fe;
+}
+
+
+tr.mat-row:first-child td:first-child {
+  border-top-left-radius: 8px;
+}
+tr.mat-row:first-child td:last-child {
+  border-top-right-radius: 8px;
+}
+tr.mat-row:last-child td:first-child {
+  border-bottom-left-radius: 8px;
+}
+tr.mat-row:last-child td:last-child {
+  border-bottom-right-radius: 8px;
+}
+
+
+.loading-container {
+  display: flex;
+  justify-content: center;
+  margin: 20px 0;
+}
+
+
+.empty-state {
+  text-align: center;
+  color: #999;
+  font-style: italic;
+  margin: 20px 0;
+}
+
+
+.actions {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.actions button {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.actions span {
+  margin-left: auto;
+  font-weight: 500;
+  color: #555;
+}
+
+
+
+

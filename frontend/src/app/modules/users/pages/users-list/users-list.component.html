@@ -1,0 +1,75 @@
+<p>Manage Users</p>
+
+<button mat-raised-button color="primary" routerLink="/dashboard/admin">
+  Back to Dashboard
+</button>
+
+<app-logout-button></app-logout-button>
+<hr />
+
+<!-- Search / Filter -->
+<mat-form-field appearance="outline" class="full-width">
+  <mat-label>Search Users</mat-label>
+  <input matInput (keyup)="applyFilter($event)" placeholder="Search by name, email, or role" />
+</mat-form-field>
+<button mat-raised-button routerLink="/users/add">
+    Add User
+  </button>
+<!-- Users Table + Paginator -->
+<div class="table-container">
+  <table mat-table [dataSource]="dataSource" class="mat-elevation-z8">
+
+    
+
+    <!-- Name -->
+    <ng-container matColumnDef="name">
+      <th mat-header-cell *matHeaderCellDef>Name</th>
+      <td mat-cell *matCellDef="let user">{{ user.name }}</td>
+    </ng-container>
+
+    <!-- Email -->
+    <ng-container matColumnDef="email">
+      <th mat-header-cell *matHeaderCellDef>Email</th>
+      <td mat-cell *matCellDef="let user">{{ user.email }}</td>
+    </ng-container>
+
+    <!-- Role -->
+    <!-- Role Column (with Admin Type in brackets if Admin) -->
+<ng-container matColumnDef="role">
+  <th mat-header-cell *matHeaderCellDef>Role</th>
+  <td mat-cell *matCellDef="let user">
+    {{ roles[user.role] }}
+    <span *ngIf="user.role === roles.Admin">{{ user.adminType ? ' (' + user.adminType + ')' : '' }}</span>
+  </td>
+</ng-container>
+
+   
+
+    <!-- Actions -->
+    <ng-container matColumnDef="actions">
+      <th mat-header-cell *matHeaderCellDef>Actions</th>
+      <td mat-cell *matCellDef="let user">
+        <button mat-icon-button color="accent" (click)="goToDetails(user.id)">
+          <mat-icon>visibility</mat-icon>
+        </button>
+        <button mat-icon-button color="primary" (click)="goToEdit(user.id)">
+          <mat-icon>edit</mat-icon>
+        </button>
+        <button mat-icon-button color="warn" *ngIf="canDelete()" (click)="deleteUser(user.id)">
+          <mat-icon>delete</mat-icon>
+        </button>
+      </td>
+    </ng-container>
+
+    <tr mat-header-row *matHeaderRowDef="displayedColumns"></tr>
+    <tr mat-row *matRowDef="let row; columns: displayedColumns;"></tr>
+  </table>
+
+  <!-- Paginator -->
+  <mat-paginator [pageSizeOptions]="[5,10,20]" showFirstLastButtons></mat-paginator>
+
+  <!-- Loading Spinner -->
+  <div *ngIf="loading" class="loading-container">
+    <mat-spinner></mat-spinner>
+  </div>
+</div>
